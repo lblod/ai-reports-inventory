@@ -1,6 +1,6 @@
 # AI Reports Inventory
 
-This repository contains notebooks for VMM data preparation and quality checks, codelist classification, entity linking, and rewrite-service evaluation. The inventory below lists the available notebooks and runnable scripts.
+This repository contains notebooks for VMM data preparation and quality checks, codelist classification, entity linking, and rewrite-service evaluation, and scripts that measure the processing time and estimate the AI cost of pipeline tasks. The inventory below lists the available notebooks and runnable scripts.
 
 ## Notebooks
 
@@ -28,4 +28,11 @@ This repository contains notebooks for VMM data preparation and quality checks, 
 
 ## Scripts
 
-No standalone runnable scripts were found in the repository at the time of this inventory.
+### Time and cost statistics
+
+See [time-cost-scripts/README.md](time-cost-scripts/README.md) for setup and usage.
+
+- [time-cost-scripts/pipeline_viz.py](time-cost-scripts/pipeline_viz.py): Builds an HTML report for one task type (translation, segmentation, entity extraction, codelist labeling or impact assessment) with processing time against input size, summary statistics per city, and a cost calculator.
+- [time-cost-scripts/pdf_to_eli_stats.py](time-cost-scripts/pdf_to_eli_stats.py): Reports processing time and estimated cost per PDF for PDF content extraction of Bamberg and the Flemish cities.
+- [time-cost-scripts/codelist_eval_stats.py](time-cost-scripts/codelist_eval_stats.py): Lists the codelist evaluation jobs with their runtime and the annotate and assess impact tasks per status.
+- [time-cost-scripts/vmm_cost_estimate.py](time-cost-scripts/vmm_cost_estimate.py): Estimates the cost of labeling VMM action plans with the climate adaptation code list by rebuilding the prompt of every call.
